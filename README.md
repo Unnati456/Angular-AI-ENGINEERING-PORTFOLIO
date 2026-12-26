@@ -1,5 +1,6 @@
 # Angular AI Engineering Portfolio
 
+
 A production-style Angular portfolio project demonstrating enterprise frontend engineering, reactive state management, reusable components, accessibility, performance patterns, testing, CI/CD readiness, and a lightweight AI-assisted code review feature.
 
 ## Highlights
